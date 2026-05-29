@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>ADOPCIÓN DE PERROS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-principal">
+        <div class="brand">
+            <img src="logo.png" alt="TechSoluciones logo" class="logo">
+            <h1 style="color: red; font-size: 48px;">Hola dog</h1>
+        </div>
+        <nav class="nav-principal">
+            <ul>
+                <li><a href="https://www.santotomas.cl/">Inicio</a></li>
+                <li><a href="#">Perritos disponibles</a></li>
+                <li><a href="#">Horario de atención</a></li>
+                <li><a href="#">Conócenos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <h2 style="color: green; font-size: 25px;">Adoptar es amor puro</h2>
+        
+        <img src="imagen.png" alt="Perrito en adopción" width="100" height="100">
+
+        <section id="hero">
+            <h2>A D O P T A R</h2>
+            <p>Puede ser por el tiempo que tú quieras</p>
+        </section>
+
+        <section class="servicios">
+            <h3>Nuestros Servicios</h3>
+            </section>
+
+        <aside class="barra-lateral">
+            <h4 style="color: purple;">Noticias Recientes</h4>
+            <p>¡Lanzamos nuestro convenio con veterinaria y peluquería!</p>
+        </aside>
+
+        <section class="redes-sociales">
+            <h2 style="color: green;">Nuestras redes sociales</h2>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.whatsapp.com/">Whatsapp</a>
+        </section>
+
+        <form action="/enviar" method="POST">
+    <h2>Formulario de contacto</h2>
+
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="text" name="apellido" placeholder="Apellido" required>
+    <input type="email" name="email" placeholder="Correo Electrónico" required>
+    <textarea name="comentario" placeholder="Tu comentario aquí"></textarea>
+
+    <button type="submit">Enviar al Servidor</button>
+</form>
+<br><br>
+
+<br><br>
+
+<h2>Registro de Ideas</h2>
+
+<form action="/registrar-idea" method="POST">
+
+    <input type="text" name="nombre" placeholder="Nombre" required>
+
+    <br><br>
+
+    <select name="departamento" required>
+        <option value="">Seleccione departamento</option>
+        <option value="Informática">Informática</option>
+        <option value="Marketing">Marketing</option>
+        <option value="Administración">Administración</option>
+    </select>
+
+    <br><br>
+
+    <textarea name="idea" placeholder="Escribe tu idea aquí"></textarea>
+
+    <br><br>
+
+    <button type="submit">Registrar Idea</button>
+
+</form>
+
+<h2>Login Seguro</h2>
+
+<form action="/login" method="POST">
+    <input type="text" name="usuario" placeholder="Usuario">
+
+    <input type="password" name="clave" placeholder="Contraseña">
+
+    <button type="submit">Iniciar Sesión</button>
+</form>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 - Programación Web IP-CFT Santo Tomás</p>
+    </footer>
+</body>
+</html>
